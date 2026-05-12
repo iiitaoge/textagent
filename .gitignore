@@ -1,0 +1,37 @@
+# Vector database (contains embedded document data, regenerated at runtime)
+faiss_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp files
+*.tmp
+*.bak
+
+# Node.js / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
